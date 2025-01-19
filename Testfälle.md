@@ -63,7 +63,7 @@ Erwartetes Ergebnis: Der Trip wird erfolgreich aktualisiert und die Änderungen 
 ## 3. GET-Anfrage zum Abrufen eines Trips nach ID
 Ziel: Überprüfen, ob die GET-Anfrage korrekt funktioniert, um einen Trip nach seiner ID abzurufen.  
 Eingabe: Der Benutzer sendet eine GET-Anfrage mit einer spezifischen Trip-ID.  
-Erwartetes Ergebnis: Die Anfrage sollte den Trip mit der entsprechenden ID zurückgeben, und alle Daten des Trips sollten korrekt sein. 
+Erwartetes Ergebnis: Die Anfrage sollte den Trip mit der entsprechenden ID zurückgeben, und alle Daten des Trips sollten korrekt sein.  
 <img width="619" alt="image" src="https://github.com/user-attachments/assets/920a0d6c-c3ee-490b-9eaa-3332dfd0e818" />   
 
 ## 4. DELETE-Anfrage zum Löschen eines Trips
