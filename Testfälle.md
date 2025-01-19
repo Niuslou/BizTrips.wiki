@@ -52,23 +52,25 @@ Erwartetes Ergebnis: Der Trip wird aus der Wishlist entfernt und verschwindet au
 Ziel: Überprüfen, ob die POST-Anfrage erfolgreich einen Trip hinzufügt.  
 Eingabe: Der Benutzer sendet eine POST-Anfrage mit den Daten eines neuen Trips.  
 Erwartetes Ergebnis: Der Trip wird erfolgreich zum Backend hinzugefügt und sollte in den zukünftigen GET-Anfragen sichtbar sein.  
-<img width="619" alt="image" src="https://github.com/user-attachments/assets/920a0d6c-c3ee-490b-9eaa-3332dfd0e818" />
+<img width="622" alt="image" src="https://github.com/user-attachments/assets/ff212187-ae8e-4f97-a72e-9a2f67be7b5c" />  
 
 ## 2. PUT-Anfrage zum Aktualisieren eines Trips
 Ziel: Überprüfen, ob die PUT-Anfrage korrekt funktioniert und die Daten eines bestehenden Trips aktualisiert werden.  
 Eingabe: Der Benutzer sendet eine PUT-Anfrage, um einen bestehenden Trip mit neuen Daten zu aktualisieren.  
 Erwartetes Ergebnis: Der Trip wird erfolgreich aktualisiert und die Änderungen werden bei zukünftigen GET-Anfragen korrekt angezeigt.  
+<img width="616" alt="image" src="https://github.com/user-attachments/assets/5759ac79-ecc3-4a41-8a71-443abbf95118" />  
 
 ## 3. GET-Anfrage zum Abrufen eines Trips nach ID
 Ziel: Überprüfen, ob die GET-Anfrage korrekt funktioniert, um einen Trip nach seiner ID abzurufen.  
 Eingabe: Der Benutzer sendet eine GET-Anfrage mit einer spezifischen Trip-ID.  
-Erwartetes Ergebnis: Die Anfrage sollte den Trip mit der entsprechenden ID zurückgeben, und alle Daten des Trips sollten korrekt sein.  
+Erwartetes Ergebnis: Die Anfrage sollte den Trip mit der entsprechenden ID zurückgeben, und alle Daten des Trips sollten korrekt sein. 
+<img width="619" alt="image" src="https://github.com/user-attachments/assets/920a0d6c-c3ee-490b-9eaa-3332dfd0e818" />   
 
 ## 4. DELETE-Anfrage zum Löschen eines Trips
 Ziel: Überprüfen, ob die DELETE-Anfrage korrekt funktioniert und einen Trip aus der Datenbank entfernt.  
 Eingabe: Der Benutzer sendet eine DELETE-Anfrage mit der ID eines Trips, den er löschen möchte.  
 Erwartetes Ergebnis: Der Trip wird erfolgreich gelöscht und sollte bei zukünftigen GET-Anfragen nicht mehr angezeigt werden.  
-
+<img width="616" alt="image" src="https://github.com/user-attachments/assets/a5e15cc6-54ce-487d-82ef-426c55902ea8" />  
 
 # Zusammenfassung:
 Frontend-Tests überprüfen die Benutzerinteraktionen und die korrekte Anzeige von Daten auf der Benutzeroberfläche. Sie stellen sicher, dass die App richtig funktioniert, dass Benutzer mit der App interagieren können (z. B. durch das Hinzufügen und Entfernen von Trips) und dass die Anzeige korrekt ist.  
