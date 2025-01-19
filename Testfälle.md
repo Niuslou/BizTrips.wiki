@@ -1,9 +1,9 @@
 # Frontend-Tests: Erklärung
 
 ## 1. App-Komponente rendert mit der richtigen Überschrift
-Ziel: Überprüfen, ob die App-Komponente korrekt rendert und die richtige Überschrift anzeigt.
-Eingabe: Der Test rendert die App und prüft, ob die Überschrift "Welcome to biztrips-app" angezeigt wird.
-Erwartetes Ergebnis: Die Überschrift "Welcome to biztrips-app" wird korrekt im DOM angezeigt.
+Ziel: Überprüfen, ob die App-Komponente korrekt rendert und die richtige Überschrift anzeigt.  
+Eingabe: Der Test rendert die App und prüft, ob die Überschrift "Welcome to biztrips-app" angezeigt wird.  
+Erwartetes Ergebnis: Die Überschrift "Welcome to biztrips-app" wird korrekt im DOM angezeigt.  
 
 ## 2. TripList-Komponente zeigt "Loading"-Nachricht an
 Ziel: Überprüfen, ob während des Ladens der Trips die "Loading"-Nachricht korrekt angezeigt wird.
