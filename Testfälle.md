@@ -52,6 +52,7 @@ Erwartetes Ergebnis: Der Trip wird aus der Wishlist entfernt und verschwindet au
 Ziel: Überprüfen, ob die POST-Anfrage erfolgreich einen Trip hinzufügt.  
 Eingabe: Der Benutzer sendet eine POST-Anfrage mit den Daten eines neuen Trips.  
 Erwartetes Ergebnis: Der Trip wird erfolgreich zum Backend hinzugefügt und sollte in den zukünftigen GET-Anfragen sichtbar sein.  
+<img width="619" alt="image" src="https://github.com/user-attachments/assets/920a0d6c-c3ee-490b-9eaa-3332dfd0e818" />
 
 ## 2. PUT-Anfrage zum Aktualisieren eines Trips
 Ziel: Überprüfen, ob die PUT-Anfrage korrekt funktioniert und die Daten eines bestehenden Trips aktualisiert werden.  
